@@ -1,0 +1,14 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" rx="40" fill="url(#paint0_linear)"/>
+  <circle cx="400" cy="320" r="150" fill="#D9C3B3"/>
+  <path d="M190 806C190 669.072 300.072 559 437 559H363C499.928 559 610 669.072 610 806V882H190V806Z" fill="#D9C3B3"/>
+  <path d="M250 155C312.8 109.8 392.5 102.167 425 107C467.333 112.333 545.3 142 580.5 233C615.7 324 583.833 422.667 563.5 460C548.667 419 486.5 331.4 357.5 308.5C228.5 285.6 210.083 202.333 220 164.5L250 155Z" fill="#B58266"/>
+  <path d="M232 886C244.5 762.5 307.9 700.1 335.5 684.5C370.167 723.333 463.1 766.2 557.5 675C606.7 715 626.667 827 630.5 878L232 886Z" fill="#B58266"/>
+  <text x="50%" y="93%" dominant-baseline="middle" text-anchor="middle" fill="#7F3D1F" font-family="Georgia, serif" font-size="56">Add profile.jpg</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="86.5" y1="68.5" x2="711" y2="937.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7EEE6"/>
+      <stop offset="1" stop-color="#E3D3C7"/>
+    </linearGradient>
+  </defs>
+</svg>
